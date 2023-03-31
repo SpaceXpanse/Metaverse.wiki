@@ -1,9 +1,7 @@
 Last updated Friday 31 March 2023
 
 # Very special thanks:  
-Martin Schweiger
-
-Orbiter home: [orbit.medphys.ucl.ac.uk](http://orbit.medphys.ucl.ac.uk/)
+Martin Schweiger and his excellent Orbiter: [orbit.medphys.ucl.ac.uk](http://orbit.medphys.ucl.ac.uk/)
 
 # Special thanks:
 
