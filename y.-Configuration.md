@@ -2329,7 +2329,9 @@ mesh files. They are located in the SpaceXpancesdk\\utils folder.
     groups, e.g. to address them for animations and dynamic material
     updates.
 
-Copyright (c) 2000-2022 Martin Schweiger
-Copyright (c) 2022-2023 SpaceXpance
+***
+
+Copyright (c) 2000-2022 Martin Schweiger  
+Copyright (c) 2022-2023 SpaceXpance  
 
 SpaceXpance Multiverse home: [www.spacexpanse.org](http://www.spacexpanse.org/)
