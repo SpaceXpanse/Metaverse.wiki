@@ -1,1 +1,1 @@
-Welcome to the Metaverse wiki!
+Welcome to the SpaceXpanse Metaverse Simulator wiki!
