@@ -1,4 +1,4 @@
-# 3D Models
+# 3D Models - Developer’s guide 
 #  Introduction
 
 This document contains guidelines on developing new 3D models for
