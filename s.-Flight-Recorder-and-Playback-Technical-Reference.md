@@ -618,8 +618,8 @@ be two consecutive samples, with recorded state vectors
 
 <div style="margin-left:0in;margin-right:0in;">
 
-$\\begin{array}{c}r\\left({t}\_{0})={r}\_{0}\\phantom{\\rule{2em}{0ex}}r\\right({t}\_{1})={r}\_{1}\\\\ 
-v\\left({t}\_{0})={v}\_{0}\\phantom{\\rule{2em}{0ex}}v\\right({t}\_{1})={v}\_{1}\\end{array}$
+`$\\begin{array}{c}r\\left({t}\_{0})={r}\_{0}\\phantom{\\rule{2em}{0ex}}r\\right({t}\_{1})={r}\_{1}\\\\ `
+`v\\left({t}\_{0})={v}\_{0}\\phantom{\\rule{2em}{0ex}}v\\right({t}\_{1})={v}\_{1}\\end{array}$`
 
 </div>
 
@@ -638,8 +638,8 @@ which satisfy the boundary conditions, we integrate the state vectors:
 
 <div style="margin-left:0in;margin-right:0in;">
 
-$\\begin{array}{c}v(t)=\\underset{0}{\\overset{\\mathit{\\Delta t}}{\\int }}a\\left({t}^{\\text{'}}\\right)d{t}^{\\text{'}}={v}\_{0}+{a}\_{0}\\mathit{\\Delta t}+\\frac{1}{2}{\\mathit{b\\Delta t}}^{2}\\\\ 
-r(t)=\\underset{0}{\\overset{\\mathit{\\Delta t}}{\\int }}v\\left({t}^{\\text{'}}\\right)d{t}^{\\text{'}}={r}\_{0}+{v}\_{0}\\mathit{\\Delta t}+\\frac{1}{2}{a}\_{0}{\\mathit{\\Delta t}}^{2}+\\frac{1}{6}{\\mathit{b\\Delta t}}^{3}\\end{array}$
+`$\\begin{array}{c}v(t)=\\underset{0}{\\overset{\\mathit{\\Delta t}}{\\int }}a\\left({t}^{\\text{'}}\\right)d{t}^{\\text{'}}={v}\_{0}+{a}\_{0}\\mathit{\\Delta t}+\\frac{1}{2}{\\mathit{b\\Delta t}}^{2}\\\\ `
+`r(t)=\\underset{0}{\\overset{\\mathit{\\Delta t}}{\\int }}v\\left({t}^{\\text{'}}\\right)d{t}^{\\text{'}}={r}\_{0}+{v}\_{0}\\mathit{\\Delta t}+\\frac{1}{2}{a}\_{0}{\\mathit{\\Delta t}}^{2}+\\frac{1}{6}{\\mathit{b\\Delta t}}^{3}\\end{array}$`
 
 </div>
 
