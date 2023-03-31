@@ -1,10 +1,3 @@
-# **SpaceXpance Configuration**
-
-Copyright (c) 2000-2022 Martin Schweiger
-Copyright (c) 2022-2023 SpaceXpance
-
-SpaceXpance Multiverse home: [www.spacexpanse.org](http://www.spacexpanse.org/)
-
 # <span id="anchor"></span>Introduction
 
 This document contains information about the various file formats used
@@ -2335,3 +2328,8 @@ mesh files. They are located in the SpaceXpancesdk\\utils folder.
     included by the vessel code for convenient access to named mesh
     groups, e.g. to address them for animations and dynamic material
     updates.
+
+Copyright (c) 2000-2022 Martin Schweiger
+Copyright (c) 2022-2023 SpaceXpance
+
+SpaceXpance Multiverse home: [www.spacexpanse.org](http://www.spacexpanse.org/)
