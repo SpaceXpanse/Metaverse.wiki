@@ -1,4 +1,3 @@
-# SpaceXpanse Credits & Contributions
 Last updated Friday 31 March 2023
 
 # Very special thanks:
