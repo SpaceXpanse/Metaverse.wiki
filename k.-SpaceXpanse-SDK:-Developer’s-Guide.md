@@ -1,8 +1,8 @@
-# Developer’s Guide: 3D Models
+# 3D Models
 #  Introduction
 
 This document contains guidelines on developing new 3D models for
-spacecraft visualisation in SpaceXpanse. It is aimed at addon
+spacecraft visualization in SpaceXpanse. It is aimed at addon
 developers, or anyone who wants to extend SpaceXpanse’s functionality.=
 How to create a new spacecraft class =
 
