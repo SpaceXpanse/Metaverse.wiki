@@ -1,1 +1,1 @@
-Browse the documentation from the right..
+Use the sidebar in the right to navigate through the documentation
